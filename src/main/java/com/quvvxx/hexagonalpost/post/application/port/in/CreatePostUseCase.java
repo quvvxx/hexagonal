@@ -1,4 +1,4 @@
-package com.quvvxx.hexagonalpost.post.port.in;
+package com.quvvxx.hexagonalpost.post.application.port.in;
 
 import com.quvvxx.hexagonalpost.post.application.dto.CreatePostCommand;
 import com.quvvxx.hexagonalpost.post.application.dto.CreatePostResult;
